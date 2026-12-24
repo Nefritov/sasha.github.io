@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#08090b" />
-  <meta name="description" content="Fable — Minecraft-клиент нового поколения: 680+ косметики, CS2-ножи, 3D-персонаж, моды и общий чат. Скачайте лаунчер." />
+  <meta name="description" content="Fable — Minecraft-клиент нового поколения: косметика с 3D-примеркой, ножи в стиле CS2, каталог модов, маркет конфигов и общий чат. Создайте Fable ID и установите лаунчер прямо с сайта." />
   <title>Fable — Знай больше. Побеждай с fable.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -24,12 +24,13 @@
       </a>
       <ul class="island-links" id="islandLinks">
         <li><a href="#features">Возможности</a></li>
-        <li><a href="#products">Продукты</a></li>
-        <li><a href="#launch">Как начать</a></li>
+        <li><a href="#cosmetics">Косметика</a></li>
+        <li><a href="#account">Аккаунт</a></li>
         <li><a href="#gallery">Галерея</a></li>
       </ul>
       <div class="island-actions">
-        <a class="btn btn-primary btn-sm" href="#download">Скачать</a>
+        <a class="btn btn-glass btn-sm nav-account" href="#account" id="navAccountBtn">Войти</a>
+        <a class="btn btn-primary btn-sm" href="http://201.58.181.245:25001/download" data-download>Скачать</a>
         <button class="menu-toggle" id="menuToggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="islandLinks">
           <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
@@ -47,10 +48,10 @@
         <h1 class="hero-title" id="heroTitle">Знай больше.<br />Побеждай с <span class="accent" translate="no">fable</span>.</h1>
         <p class="hero-sub">Поднимите свой игровой процесс на новый уровень. Контроль, скорость и точность — всё уже внутри.</p>
         <div class="hero-cta">
-          <a class="btn btn-primary" href="#download">Скачать лаунчер</a>
-          <a class="btn btn-glass" href="#features">Узнать больше</a>
+          <a class="btn btn-primary" href="http://201.58.181.245:25001/download" data-download>Установить лаунчер</a>
+          <a class="btn btn-glass" href="#account">Создать Fable ID</a>
         </div>
-        <p class="hero-hint">Minecraft 1.21.11 · Fabric · Бесплатно</p>
+        <p class="hero-hint">Minecraft 1.21.11 · Fabric · Windows</p>
       </div>
       <a class="scroll-cue" href="#features" aria-label="Прокрутить к возможностям">
         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
@@ -66,12 +67,12 @@
         <div class="grid-3">
           <article class="card">
             <img class="card-icon" src="assets/cat-logo.png" alt="" width="48" height="48" loading="lazy" />
-            <h3>680+ косметики</h3>
-            <p>Плащи, крылья, питомцы, головные уборы и оружие. Примеряйте всё на 3D-персонаже прямо в лаунчере.</p>
+            <h3>Косметика и 3D-примерка</h3>
+            <p>Плащи, крылья, питомцы, головные уборы, рюкзаки и оружие. Примеряйте всё на 3D-персонаже прямо в лаунчере.</p>
           </article>
           <article class="card">
             <span class="card-glyph" aria-hidden="true">✦</span>
-            <h3>148 CS2-ножей</h3>
+            <h3>Ножи в стиле CS2</h3>
             <p>Точная геометрия, анимации и звуки из Counter-Strike 2. Заменяют алмазный и незеритовый меч.</p>
           </article>
           <article class="card">
@@ -82,7 +83,7 @@
           <article class="card">
             <span class="card-glyph" aria-hidden="true">◎</span>
             <h3>Общий чат и друзья</h3>
-            <p>Онлайн, личные сообщения, роли и новости сообщества — всё в одном хабе, на вашем сервере.</p>
+            <p>Онлайн-список, личные сообщения, заявки в друзья и новости сообщества — всё в одном окне.</p>
           </article>
           <article class="card">
             <span class="card-glyph" aria-hidden="true">◈</span>
@@ -98,66 +99,156 @@
       </div>
     </section>
 
-    <!-- Products -->
-    <section class="section section-alt" id="products" aria-labelledby="productsTitle">
+    <!-- Cosmetics showcase -->
+    <section class="section section-alt" id="cosmetics" aria-labelledby="cosmeticsTitle">
       <div class="container">
-        <p class="eyebrow">ПРОДУКТЫ</p>
-        <h2 class="section-title" id="productsTitle">Выберите свой путь.</h2>
-        <p class="section-lead">Всё доступно из личного кабинета лаунчера сразу после входа.</p>
-        <div class="grid-3">
-          <article class="product">
-            <span class="product-tag">ЛАУНЧЕР</span>
-            <h3>Fable Launcher</h3>
-            <p>Менеджер аккаунтов, 3D-примерка, каталог модов, чат и автообновление. Один вход — весь функционал.</p>
-            <div class="product-price">Бесплатно</div>
-            <a class="btn btn-glass btn-block" href="#download">Скачать</a>
-          </article>
-          <article class="product product-featured">
-            <span class="product-tag">КЛИЕНТ</span>
-            <h3><span class="accent" translate="no">Fable</span> 1.21.11</h3>
-            <p>Полная сборка для Fabric 1.21.11: визуалы, косметика, CS2-ножи, маркет и сообщество.</p>
-            <div class="product-price">Бесплатно</div>
-            <a class="btn btn-primary btn-block" href="#download">Получить</a>
-          </article>
-          <article class="product">
-            <span class="product-tag">ВНУТРИ ИГРЫ</span>
-            <h3>Кристаллы</h3>
-            <p>Внутренняя валюта за ежедневные подарки и активность. Покупайте косметику и конфиги в мастерской.</p>
-            <div class="product-price">За активность</div>
-            <a class="btn btn-glass btn-block" href="#features">Подробнее</a>
-          </article>
+        <p class="eyebrow">КОСМЕТИКА</p>
+        <h2 class="section-title" id="cosmeticsTitle">Косметика <span class="accent" translate="no">fable</span>.</h2>
+        <p class="section-lead">Крылья, плащи, питомцы, головные уборы, оружие и аксессуары. Каждый предмет примеряется на 3D-персонаже и появляется в игре.</p>
+        <div class="chips" id="cosmeticFilters" role="group" aria-label="Категории косметики"></div>
+        <div class="cos-grid" id="cosmeticGrid"></div>
+        <p class="cos-note">И ещё больше — в мастерской лаунчера. <a href="#download">Установите Fable</a>, чтобы примерить всё на себе.</p>
+      </div>
+    </section>
+
+    <!-- Account -->
+    <section class="section" id="account" aria-labelledby="accountTitle">
+      <div class="container">
+        <p class="eyebrow">FABLE ID</p>
+        <h2 class="section-title" id="accountTitle">Один аккаунт для сайта<br />и лаунчера.</h2>
+        <p class="section-lead">Зарегистрируйтесь здесь — и войдите в лаунчере тем же ником и паролем. Прогресс, косметика и кристаллы хранятся на сервере.</p>
+
+        <div class="account-layout" id="accountLayout">
+          <div class="panel auth-panel" id="authPanel">
+            <div class="auth-tabs" role="tablist" aria-label="Вход или регистрация">
+              <button class="auth-tab active" id="tabLogin" role="tab" type="button" aria-selected="true" aria-controls="authForm">Вход</button>
+              <button class="auth-tab" id="tabRegister" role="tab" type="button" aria-selected="false" aria-controls="authForm">Регистрация</button>
+            </div>
+
+            <div class="mixed-note hidden" id="mixedNote" role="note">
+              <strong>Вход доступен на зеркале сайта.</strong>
+              <span>Браузер блокирует запросы к серверу аккаунтов с HTTPS-страницы. Откройте сайт по прямой ссылке — там регистрация и вход работают:</span>
+              <a class="btn btn-glass btn-sm" href="http://201.58.181.245:25001/#account">Открыть страницу входа</a>
+            </div>
+
+            <form class="auth-form" id="authForm" novalidate>
+              <label class="field">
+                <span>Ник</span>
+                <input id="authName" name="username" type="text" maxlength="16" placeholder="Player" autocomplete="username" autocapitalize="off" spellcheck="false" required />
+              </label>
+              <label class="field">
+                <span>Пароль</span>
+                <input id="authPass" name="password" type="password" maxlength="64" placeholder="Минимум 6 символов" autocomplete="current-password" required />
+              </label>
+              <label class="field hidden" id="authPass2Field">
+                <span>Повторите пароль</span>
+                <input id="authPass2" name="password2" type="password" maxlength="64" placeholder="Ещё раз" autocomplete="new-password" />
+              </label>
+              <p class="form-msg" id="authMsg" role="alert"></p>
+              <button class="btn btn-primary btn-block" id="authSubmit" type="submit">Войти</button>
+            </form>
+            <p class="auth-foot" id="authFoot">Нет аккаунта? <button class="link-inline" type="button" data-auth-switch="register">Зарегистрируйтесь</button> — это займёт полминуты.</p>
+          </div>
+
+          <aside class="panel account-info" aria-label="Что даёт Fable ID">
+            <h3>Что даёт Fable ID</h3>
+            <ul class="check-list">
+              <li>Вход в лаунчер тем же ником и паролем</li>
+              <li>Косметика, кристаллы и прогресс на сервере</li>
+              <li>API-ключи для ручного входа и подключения</li>
+              <li>Друзья, личные сообщения и общий чат</li>
+              <li>Покупки и продажи на маркете конфигов</li>
+            </ul>
+            <div class="account-steps">
+              <div class="account-step"><span>1</span><p>Создайте аккаунт на этой странице.</p></div>
+              <div class="account-step"><span>2</span><p>Установите лаунчер кнопкой «Установить».</p></div>
+              <div class="account-step"><span>3</span><p>В лаунчере откройте «Аккаунты» → «Fable ID» и войдите.</p></div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="panel profile-panel hidden" id="profilePanel">
+          <div class="profile-head">
+            <span class="avatar" id="profAvatar" aria-hidden="true">F</span>
+            <div class="profile-id">
+              <div class="prof-name" id="profName">—</div>
+              <div class="prof-sub" id="profSub">Fable ID</div>
+            </div>
+            <button class="btn btn-glass btn-sm" id="logoutBtn" type="button">Выйти</button>
+          </div>
+
+          <div class="profile-stats">
+            <div class="stat">
+              <span class="stat-label">Статус</span>
+              <span class="stat-value" id="profStatus">—</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Кристаллы</span>
+              <span class="stat-value num" id="profBalance">0</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Косметика</span>
+              <span class="stat-value" id="profOwned">—</span>
+            </div>
+          </div>
+
+          <div class="keys-block">
+            <div class="keys-head">
+              <div>
+                <h3>API-ключи</h3>
+                <p class="keys-lead">Ключ заменяет пароль в лаунчере и подключает к серверу. Храните его как пароль — показывается один раз.</p>
+              </div>
+              <form class="key-create" id="keyCreateForm">
+                <label class="sr-only" for="keyLabel">Название ключа</label>
+                <input id="keyLabel" type="text" maxlength="32" placeholder="Например, «Мой ПК»" autocomplete="off" />
+                <button class="btn btn-primary btn-sm" id="keyCreateBtn" type="submit">Создать ключ</button>
+              </form>
+            </div>
+
+            <div class="key-new hidden" id="keyNew" role="status">
+              <div class="key-new-title">Новый ключ создан — скопируйте его сейчас</div>
+              <div class="key-new-row">
+                <code id="keyNewVal">fbl_…</code>
+                <button class="btn btn-glass btn-sm" id="keyCopyBtn" type="button">Скопировать</button>
+              </div>
+              <p class="key-new-hint">В лаунчере: «Аккаунты» → «Fable ID» → «Войти по ключу».</p>
+            </div>
+
+            <ul class="keys-list" id="keysList"></ul>
+            <p class="keys-empty" id="keysEmpty">Ключей пока нет — создайте первый.</p>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- Launch steps -->
-    <section class="section" id="launch" aria-labelledby="launchTitle">
+    <section class="section section-alt" id="launch" aria-labelledby="launchTitle">
       <div class="container">
         <p class="eyebrow">ЗАПУСК ЗА НЕСКОЛЬКО МИНУТ</p>
-        <h2 class="section-title" id="launchTitle">От скачивания до игры.</h2>
-        <p class="section-lead">Без сложной настройки: скачали лаунчер, вошли в аккаунт и играете.</p>
+        <h2 class="section-title" id="launchTitle">От сайта до игры.</h2>
+        <p class="section-lead">Без сложной настройки: создали Fable ID, установили лаунчер — и играете.</p>
         <ol class="steps">
           <li class="step">
             <span class="step-num">01</span>
-            <h3>Создайте аккаунт</h3>
-            <p>Быстрый вход в лаунчере: офлайн-ник или Microsoft. Один аккаунт — доступ ко всем функциям.</p>
+            <h3>Создайте Fable ID</h3>
+            <p>Регистрация на сайте занимает полминуты. Этот же ник и пароль работают в лаунчере.</p>
           </li>
           <li class="step">
             <span class="step-num">02</span>
-            <h3>Скачайте клиент</h3>
-            <p>Лаунчер автоматически установит Minecraft 1.21.11, Fabric и актуальную сборку Fable.</p>
+            <h3>Установите лаунчер</h3>
+            <p>Установщик скачивается прямо с сайта. Лаунчер сам подготовит Minecraft 1.21.11, Fabric и сборку Fable.</p>
           </li>
           <li class="step">
             <span class="step-num">03</span>
-            <h3>Играйте и побеждайте</h3>
-            <p>Настройте косметику, выберите нож, подключите моды и заходите на сервер с первой секунды.</p>
+            <h3>Войдите и играйте</h3>
+            <p>Откройте «Аккаунты» → «Fable ID», войдите и заходите на сервер с первой секунды.</p>
           </li>
         </ol>
       </div>
     </section>
 
     <!-- Gallery -->
-    <section class="section section-alt" id="gallery" aria-labelledby="galleryTitle">
+    <section class="section" id="gallery" aria-labelledby="galleryTitle">
       <div class="container">
         <p class="eyebrow">ГАЛЕРЕЯ</p>
         <h2 class="section-title" id="galleryTitle">Обои из клиента.</h2>
@@ -172,18 +263,21 @@
     </section>
 
     <!-- Download -->
-    <section class="section" id="download" aria-labelledby="downloadTitle">
+    <section class="section section-alt" id="download" aria-labelledby="downloadTitle">
       <div class="container">
         <div class="download-panel">
           <img class="download-mark" src="assets/f-mark.png" alt="" width="64" height="79" loading="lazy" />
-          <p class="eyebrow">ГОТОВЫ НАЧАТЬ?</p>
-          <h2 class="section-title" id="downloadTitle">Скачайте <span class="accent" translate="no">fable</span>.</h2>
-          <p class="section-lead">Установщик лаунчера <code>Fable Launcher Setup 1.0.0.exe</code>. Запустите его — и лаунчер сам подготовит клиент.</p>
+          <p class="eyebrow">УСТАНОВКА</p>
+          <h2 class="section-title" id="downloadTitle">Установите <span class="accent" translate="no">fable</span> прямо отсюда.</h2>
+          <p class="section-lead">Один клик — и установщик лаунчера скачается с нашего сервера. Запустите его, и лаунчер сам подготовит клиент.</p>
           <div class="hero-cta">
-            <a class="btn btn-primary" href="https://github.com/fableclient/fableclient.github.io/releases/latest" target="_blank" rel="noopener noreferrer">Скачать установщик</a>
-            <a class="btn btn-glass" href="https://github.com/fableclient/fableclient.github.io" target="_blank" rel="noopener noreferrer">Репозиторий</a>
+            <a class="btn btn-primary" href="http://201.58.181.245:25001/download" data-download>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16"/></svg>
+              Установить сейчас
+            </a>
+            <a class="btn btn-glass" href="#account">Создать Fable ID</a>
           </div>
-          <p class="hero-hint">Windows 10/11 · Java 21+ · 64-bit · ~216 МБ</p>
+          <p class="hero-hint">Windows 10/11 · 64-bit · Java 21+ · Установщик FableLauncherSetup.exe</p>
         </div>
       </div>
     </section>
@@ -198,7 +292,8 @@
       <p class="footer-copy">© 2026 Fable. Не является официальным продуктом Mojang или Microsoft.</p>
       <nav class="footer-links" aria-label="Ссылки в подвале">
         <a href="#features">Возможности</a>
-        <a href="#products">Продукты</a>
+        <a href="#cosmetics">Косметика</a>
+        <a href="#account">Аккаунт</a>
         <a href="#download">Скачать</a>
       </nav>
     </div>
